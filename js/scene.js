@@ -24,7 +24,7 @@ var obs=new MutationObserver(updateSceneFromTheme);obs.observe(document.document
 var mx=0,my=0,sy=0,t0=performance.now(),vis=true,wide=true;
 addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
 addEventListener('scroll',function(){sy=Math.min(scrollY/innerHeight,1)},{passive:true});
-function size(){var w=cv.clientWidth,h=cv.clientHeight;ren.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();wide=w/h>1.15;g.position.x=wide?62:0;g.position.y=wide?0:-88;var s=wide?1:.62;g.scale.set(s,s,s)}
+function size(){var w=cv.clientWidth,h=cv.clientHeight;ren.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();wide=w/h>1.15;g.position.x=wide?62:0;g.position.y=wide?0:-44;var s=wide?1:.62;g.scale.set(s,s,s)}
 addEventListener('resize',size);size();
 new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(cv);
 function ease(x){return 1-Math.pow(1-x,3)}
