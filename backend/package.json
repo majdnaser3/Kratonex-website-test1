@@ -1,0 +1,2 @@
+{ "name": "kratonex-site", "version": "1.0.0", "private": true, "engines": { "node": ">=18" },
+  "scripts": { "build": "node backend/build.js", "start": "node backend/build.js && node backend/server.js", "dev": "node --watch-path=scripts --watch-path=server.js server.js" } }

@@ -1,0 +1,276 @@
+{
+  "services": [
+    {
+      "tier": "Core",
+      "name": "Backend and APIs",
+      "text": "ASP.NET Core, Django and Spring Boot services with clean architecture, JWT authentication and documented endpoints.",
+      "tags": [
+        "C#",
+        "Django REST",
+        "Spring Boot",
+        "SQL Server",
+        "PostgreSQL"
+      ],
+      "lead": "Jubair, Kenan"
+    },
+    {
+      "tier": "Core",
+      "name": "Data warehousing",
+      "text": "Layered ETL from ERP and CRM exports into star-schema warehouses on SQL Server.",
+      "tags": [
+        "Bronze / Silver / Gold",
+        "ETL",
+        "Star schema"
+      ],
+      "lead": "Jubair"
+    },
+    {
+      "tier": "Core",
+      "name": "Animated and cinematic web",
+      "text": "Bilingual Arabic and English sites with motion, sound, video and WebGL scenes.",
+      "tags": [
+        "HTML / CSS / JS",
+        "WebGL",
+        "RTL"
+      ],
+      "lead": "Waeven"
+    },
+    {
+      "tier": "Core",
+      "name": "Dashboards and Web3 interfaces",
+      "text": "Wallet-connected trading screens and risk dashboards with positions, alerts and multi-chain support.",
+      "tags": [
+        "Privy",
+        "Uniswap V3",
+        "ethers"
+      ],
+      "lead": "Waeven"
+    },
+    {
+      "tier": "Core",
+      "name": "Self-hosted infrastructure",
+      "text": "Ubuntu servers, multi-user cloud storage and the web, Windows and Android clients that talk to them.",
+      "tags": [
+        "Linux",
+        "SSH",
+        "Networking"
+      ],
+      "lead": "Majd"
+    },
+    {
+      "tier": "Core",
+      "name": "Network design and security",
+      "text": "Campus and WAN designs with VLANs, HSRP, OSPF, GRE tunnels and ACL segmentation, including IPv6. Designed and simulated in Cisco Packet Tracer.",
+      "tags": [
+        "VLAN",
+        "OSPF / OSPFv3",
+        "ACLs",
+        "IPv6"
+      ],
+      "lead": "Obai"
+    },
+    {
+      "tier": "Building",
+      "name": "Full-stack web applications",
+      "text": "End-to-end products from data model to interface, across Angular, React and Django or Spring Boot.",
+      "tags": [
+        "Angular",
+        "React",
+        "TypeScript"
+      ],
+      "lead": "Kenan, Feras"
+    },
+    {
+      "tier": "Building",
+      "name": "Desktop applications",
+      "text": "Windows and cross-platform tools in Python with Flet and SQLite, and in .NET.",
+      "tags": [
+        "Flet",
+        "SQLite",
+        ".NET MAUI"
+      ],
+      "lead": "Majd"
+    },
+    {
+      "tier": "Building",
+      "name": "Applied AI and local LLMs",
+      "text": "Offline-first assistants and machine learning features. In active development, with no deployed client system yet.",
+      "tags": [
+        "TensorFlow",
+        "Local LLMs",
+        "Computer vision"
+      ],
+      "lead": "Majd, Kenan"
+    },
+    {
+      "tier": "Building",
+      "name": "Code-driven video",
+      "text": "Programmatic explainers and short-form video using edge-tts, Blender, FFmpeg and Remotion.",
+      "tags": [
+        "Remotion",
+        "Blender",
+        "FFmpeg"
+      ],
+      "lead": "Majd, Waeven"
+    }
+  ],
+  "work": [
+    {
+      "name": "Ubuntu Server Project",
+      "who": "Majd",
+      "text": "A self-hosted personal cloud with multi-user file storage and web, Windows and Android clients.",
+      "tags": [
+        "Linux",
+        "Self-hosted"
+      ],
+      "repo": "majdnaser3/ubuntu-server-project"
+    },
+    {
+      "name": "Customer Management System",
+      "who": "Majd",
+      "text": "A desktop app to add, search, edit and delete customers, built with Python, Flet and SQLite.",
+      "tags": [
+        "Python",
+        "Flet",
+        "SQLite"
+      ],
+      "repo": "majdnaser3/01_Customer_Management_System"
+    },
+    {
+      "name": "SQL Data Warehouse",
+      "who": "Jubair",
+      "text": "Bronze, Silver and Gold layers with ETL and a star schema, built from ERP and CRM CSV files.",
+      "tags": [
+        "SQL Server",
+        "ETL"
+      ],
+      "repo": "JubeirMorad/SQL-Data-Warehouse-Project"
+    },
+    {
+      "name": "YourWay",
+      "who": "Jubair",
+      "text": "A platform for scholarships, training, volunteering and jobs on ASP.NET Core, SQL Server, CQRS and JWT. The public repository holds documentation only, because the source is confidential.",
+      "tags": [
+        "ASP.NET Core",
+        "CQRS",
+        "Docker"
+      ],
+      "repo": "JubeirMorad/YourWay--Backend-Project"
+    },
+    {
+      "name": "Town Center",
+      "who": "Waeven",
+      "text": "A bilingual Arabic and English website for Town Center, Damascus: 13 pages with photography and video.",
+      "tags": [
+        "HTML / CSS / JS",
+        "RTL"
+      ],
+      "repo": "xrysmond/towncenter"
+    },
+    {
+      "name": "Obsideum",
+      "who": "Waeven",
+      "text": "A trading interface on Uniswap V3 and Privy across eight chains, built for ETHOnline 2026.",
+      "tags": [
+        "Web3",
+        "Privy"
+      ],
+      "repo": "xrysmond/obsideum"
+    },
+    {
+      "name": "Eyeahead",
+      "who": "Waeven",
+      "text": "A dashboard front end for positions, wallet, exits, risk and alerts, written as plain JavaScript modules.",
+      "tags": [
+        "Dashboard",
+        "JavaScript"
+      ],
+      "repo": "xrysmond/eyeahead"
+    },
+    {
+      "name": "Unchained9",
+      "who": "Waeven",
+      "text": "An animated presentation site with sound effects.",
+      "tags": [
+        "Motion",
+        "Audio"
+      ],
+      "repo": "xrysmond/unchained9"
+    }
+  ],
+  "team": [
+    {
+      "name": "Majd Nasser",
+      "role": "CEO and Founder",
+      "text": "About five years of programming across software, AI, automation, infrastructure and hardware. Leads strategy, clients and infrastructure.",
+      "skills": [
+        "Python",
+        "C#",
+        "Linux",
+        "Arduino",
+        "ML"
+      ],
+      "gh": "majdnaser3"
+    },
+    {
+      "name": "Kenan Altawel",
+      "role": "CTO",
+      "text": "Fourth-year IT Engineering student at Damascus University, specialising in AI. Full-stack across Spring Boot, Angular, Django and Laravel.",
+      "skills": [
+        "Java",
+        "Angular",
+        "Django",
+        "PostgreSQL"
+      ],
+      "gh": "Kenan-Altawel"
+    },
+    {
+      "name": "Jubair Morad",
+      "role": "Backend Developer",
+      "text": "Self-taught .NET backend developer, freelancing since March 2026. Clean Architecture, CQRS, SQL Server and JWT.",
+      "skills": [
+        "ASP.NET Core",
+        "EF Core",
+        "SQL Server",
+        "Docker"
+      ],
+      "gh": "JubeirMorad"
+    },
+    {
+      "name": "Waeven Xrysmond",
+      "role": "Creative and Frontend",
+      "text": "Content, social media, video editing, 3D and frontend. Ten public web repositories in 2026, from cinematic sites to dashboards.",
+      "skills": [
+        "Frontend",
+        "Motion",
+        "3D",
+        "Video"
+      ],
+      "gh": "xrysmond"
+    },
+    {
+      "name": "Obai",
+      "role": "Security and Operations",
+      "text": "Network engineering with hands-on Cisco work: redundant campus design, WAN tunnels, IPv6 and ACL-based segmentation.",
+      "skills": [
+        "Cisco",
+        "OSPF",
+        "HSRP",
+        "ACLs"
+      ],
+      "gh": "obai07"
+    },
+    {
+      "name": "Feras Obeid",
+      "role": "Frontend and Full-Stack",
+      "text": "Informatics Engineering student with 30 public repositories in C# and TypeScript. Working through DevOps and penetration testing courses.",
+      "skills": [
+        "C#",
+        "TypeScript",
+        "Angular",
+        "REST"
+      ],
+      "gh": "fares2718"
+    }
+  ]
+}
